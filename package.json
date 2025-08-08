@@ -1,0 +1,28 @@
+{
+  "name": "mac-assistant",
+  "version": "1.0.0",
+  "description": "A macOS assistant that understands natural language commands and executes them using Gemini or OpenAI.",
+  "scripts": {
+    "start": "source env/bin/activate && python3 backend/main.py"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "6.7.2",
+    "@fortawesome/fontawesome-svg-core": "6.7.2",
+    "@fortawesome/free-brands-svg-icons": "6.7.2",
+    "@fortawesome/free-regular-svg-icons": "6.7.2",
+    "@fortawesome/free-solid-svg-icons": "6.7.2",
+    "@types/prismjs": "1.26.5",
+    "autoprefixer": "10.4.21",
+    "http-server": "14.1.1",
+    "image-size": "2.0.2",
+    "postcss": "8.5.6",
+    "pptxgenjs": "4.0.0",
+    "prismjs": "1.30.0",
+    "sharp": "0.34.1",
+    "tailwindcss": "4.1.10",
+    "ts-node": "10.9.2",
+    "typescript": "5.8.3"
+  },
+  "author": "Diego Cicotoste",
+  "license": "MIT"
+}
